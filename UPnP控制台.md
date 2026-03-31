@@ -47,7 +47,7 @@ UPnP控制台首先采用“广播+常用端口扫描”的方法尝试发现设
 
 在Openwrt路由器上可以设置，有时这几个选项会影响是否可以创建删除映射。
 
-<img width="1990" height="1110" alt="image" src="https://github.com/user-attachments/assets/a1f6b864-64ac-4bda-8f42-0b408202ae9f" />
+<img width="1273" height="836" alt="image" src="https://github.com/user-attachments/assets/63232559-e54d-4a75-93ec-8d521691df43" />
 
 **2、路由器UPnP设备并未实际生效**
 
