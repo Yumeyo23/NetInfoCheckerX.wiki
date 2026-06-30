@@ -6,7 +6,9 @@
 
 通过TcpClient尝试与被测目标的选定端口握手，以探测目标端口是否开启。
 
-这个功能目前只支持扫描TCP端口，不支持扫描其他协议的端口。适合要求不高的时候使用，如有更高要求可以使用[[PortScan](https://www.the-sz.com/products/portscan/)](https://www.the-sz.com/products/portscan/)、[[Network Scanner](https://www.softperfect.com/products/networkscanner/)](https://www.softperfect.com/products/networkscanner/)等软件
+这个功能目前只支持扫描TCP端口，不支持扫描其他协议的端口。适合要求不高的时候使用，
+
+如有更高要求可以使用[PortScan](https://www.the-sz.com/products/portscan/)、[Network Scanner](https://www.softperfect.com/products/networkscanner/)等软件
 
 
 
