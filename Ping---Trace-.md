@@ -4,19 +4,27 @@
 
 ## Ping+
 
-<img width="668" height="523" alt="image" src="https://github.com/user-attachments/assets/23874873-b607-411b-9952-94a67483fdf0" />
+<img width="694" height="529" alt="image" src="https://github.com/user-attachments/assets/c990ddc9-51da-4a94-acd1-e8c3fc9c8420" />
 
-这是一个支持自选网卡出口的、支持IPv4/IPv6双栈、支持ICMP/UDP/TCP三协议的Ping测试器。相比系统Ping功能适度增强，更加实用，体积小巧。（UDP Ping是怎么Ping的？看后文QA）
+这是一个支持自选网卡出口的、支持IPv4/IPv6双栈、支持ICMP/UDP/TCP三协议的Ping测试器。
+
+相比系统Ping功能适度增强，更加实用，体积小巧。（UDP Ping是怎么Ping的？看后文QA）
+
+****10.2607.1.0本功能更新了频率设置（Tickrate）、10.2607.1.1版本更新了测试结果折线图显示。****
+
+Tickrate设置支持1、2、4、8、16、32、64、128tick。
+
+****现在你可以以自己喜欢的tick来发起连续Ping测试，以测试特定网络稳定性****
 
 Socket模拟测试时，精度为0.1ms，兼容模式精度为1ms。
 
-每次Ping的延迟分层设色显示，一目了然；
-
-提供简单的结果统计，显示最低/最高延迟及其所在位置，显示平均延迟和丢包率。
+每次Ping的延迟分层设色显示，一目了然；提供简单的结果统计，显示最低/最高延迟及其所在位置，显示平均延迟和丢包率。
 
 支持一键保存本次测试结果。
 
-<img width="668" height="523" alt="image" src="https://github.com/user-attachments/assets/f45bfed4-e9d5-4f86-a938-e2d98f87f733" />
+<img width="694" height="529" alt="image" src="https://github.com/user-attachments/assets/d45e8543-aa4d-47c5-bb10-6ec1580a61fe" />
+
+<img width="694" height="349" alt="image" src="https://github.com/user-attachments/assets/9f7f520b-f2c3-42a5-b0ea-3d0d2dc61a8d" />
 
 ## Trace+
 
