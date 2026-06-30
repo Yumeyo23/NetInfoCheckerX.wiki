@@ -36,10 +36,13 @@ Socket模拟测试时，精度为0.1ms，兼容模式精度为1ms。
 
 提供每跳归属地参考（IP2RG数据库精度有限，归属地仅供参考，有疑惑的建议还是单独查一下对应IP）
 
+**Trace+于10.2607.1.1版开始支持了MTR测试模式，欢迎使用**
+
 支持一键保存本次测试结果。
 
 <img width="694" height="780" alt="image" src="https://github.com/user-attachments/assets/f7a8a89a-09f6-43ce-83ae-1d01ff5b2bde" />
 
+<img width="694" height="784" alt="image" src="https://github.com/user-attachments/assets/cb9f577c-8910-4144-8b0b-b94fc090efef" />
 
 ## 常见问题QA
 
