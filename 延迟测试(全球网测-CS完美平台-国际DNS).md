@@ -4,6 +4,7 @@
 
 <img width="524" height="536" alt="image" src="https://github.com/user-attachments/assets/b63a354d-dfdc-4282-9d5c-fe69c2391cd5" />
 <img width="766" height="445" alt="image" src="https://github.com/user-attachments/assets/acdae5bd-99ae-4a65-9ee3-1f24333b867a" />
+<img width="524" height="628" alt="image" src="https://github.com/user-attachments/assets/674337c4-0108-465c-a391-b29f954c1867" />
 
 测试界面支持选择网卡出口测试。全部测试采用32字节 ICMP Ping，显示格式: 延迟ms(TTL)
 
@@ -27,12 +28,19 @@
 
 注：游戏采用udp协议，本测试采用icmp协议，故不能完全代表游戏延迟，只做大致参考。
 
+### 延迟测试-国际DNS：是选择的一批对应国家主流的、国内能Ping通的DNS服务器。
+
+<img width="524" height="628" alt="image" src="https://github.com/user-attachments/assets/cf86620b-08e1-481d-a2d8-da86cd997cd0" />
+
+挑选了一批全球各地的主流的DNS，测试本机网络ICMP出国性能
+
+注：游戏采用udp协议，本测试采用icmp协议，故不能完全代表游戏延迟，只做大致参考。
 
 ## 常见问题QA
 
 #### 这个测试可以说明什么？
 
-可以反映当前选择网卡**到全国主要节点的几乎最低的延迟**：
+可以反映当前选择网卡**到全国主要节点的几乎最低的延迟**/CS完美世界平台的延迟/ICMP出国延迟：
 
 全球网测的这些节点IP都是非常高优先级的，有些甚至就是当地DNS同一个段。能被设为全省默认DNS的IP段，你可以思考一下其含金量。测试你到他们的延迟，基本上就是当前到对应地区最低的延迟。
 
@@ -40,7 +48,7 @@ CS2完美平台则是到CS2这款游戏实际服务器的ICMP延迟。至于为�
 
 #### 默认超时是多少？
 
-本部分超时被定义为1秒，不可修改。
+本部分超时被定义为1秒，不可修改，Ping国际DNS超时是2秒。
 
 请注意前文提示，由于Socket自身的原因，如果指定网卡测试（选择的不是“系统默认ICMP兼容模式”），有概率就会出现偶尔丢几个包，这是正常的，不一定是真实丢包
 
