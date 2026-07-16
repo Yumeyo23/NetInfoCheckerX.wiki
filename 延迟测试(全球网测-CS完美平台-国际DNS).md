@@ -1,16 +1,16 @@
 # 延迟测试
 
-通过测试到全国骨干网和游戏服务器的延迟，直观的显示出网络性能。
-
-<img width="524" height="536" alt="image" src="https://github.com/user-attachments/assets/b63a354d-dfdc-4282-9d5c-fe69c2391cd5" />
-<img width="766" height="445" alt="image" src="https://github.com/user-attachments/assets/acdae5bd-99ae-4a65-9ee3-1f24333b867a" />
-<img width="524" height="628" alt="image" src="https://github.com/user-attachments/assets/674337c4-0108-465c-a391-b29f954c1867" />
+通过测试到全国骨干网/游戏服务器/国外DNS服务器的延迟，直观的显示出网络国内/国外/游戏性能。
 
 测试界面支持选择网卡出口测试。全部测试采用32字节 ICMP Ping，显示格式: 延迟ms(TTL)
 
 指定网卡时使用自建Socket实现，偶尔会延迟猝增（表现为突然爆红或者丢包一下）
 
 可切换网卡为"系统默认(ICMP兼容模式)"使用原生Ping更稳定，但不能指定网卡出口。
+
+<img width="524" height="536" alt="image" src="https://github.com/user-attachments/assets/b63a354d-dfdc-4282-9d5c-fe69c2391cd5" />
+<img width="766" height="445" alt="image" src="https://github.com/user-attachments/assets/acdae5bd-99ae-4a65-9ee3-1f24333b867a" />
+<img width="524" height="628" alt="image" src="https://github.com/user-attachments/assets/674337c4-0108-465c-a391-b29f954c1867" />
 
 ### 延迟测试-全球网测：是“全球网测”App的“北上广成武”五个地区的三网节点。
 
