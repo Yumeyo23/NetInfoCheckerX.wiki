@@ -6,7 +6,7 @@ iPerf是一款广泛使用的测速工具，相较于传统的网速测试，iPe
 
 查询器X为iPerf3编写了直观的GUI界面，你不再需要记忆复杂的命令和各种脚本，只需轻点鼠标即可发起测试。
 
-<img width="574" height="227" alt="image" src="https://github.com/user-attachments/assets/0bf4a2da-92df-4f9d-a539-b296b7b1e288" />
+<img width="549" height="299" alt="image" src="https://github.com/user-attachments/assets/5b5b5ab2-4fce-4db7-9ba8-061f33a820be" />
 
 查询器X集成了服务端（Server）与客户端（Client），无论是想让本机作为“终点”还是“起点”都能轻松应对。
 
