@@ -8,4 +8,4 @@
 
 (I'm based in China, so WeChat Pay and Alipay are the way to go.)
 
-<img width="1893" height="824" alt="Yumeyo_2026-07-29_06-07-38" src="https://github.com/user-attachments/assets/6ee7b400-c3f9-4ce7-b327-924578511695" />
+<img width="1200" height="500" alt="Yumeyo_2026-07-29_06-07-38" src="https://github.com/user-attachments/assets/6ee7b400-c3f9-4ce7-b327-924578511695" />
