@@ -1,7 +1,7 @@
-# DNS劫持测试/DNS真选
+# DNS解析对比(劫持)测试/DNS真选/DNS出口(泄漏)测试
 
-## DNS劫持测试
-<img width="460" height="418" alt="image" src="https://github.com/user-attachments/assets/b43f4d41-5938-44cc-911f-a7365da57cb7" />
+## DNS解析对比(劫持)测试
+<img width="460" height="393" alt="image" src="https://github.com/user-attachments/assets/a9a2f080-94de-43d7-884f-fe340e7fcc81" />
 
 我们于10.2605.4.0版本起，大幅修改DNS劫持测试。现在你可以：
 
@@ -34,4 +34,12 @@
 > **本功能只负责测算各服务器的解析耗时，不负责解析结果是否被劫持等情况。如有疑惑请自行核对。**
 >
 > 测试结果中，正体表示服务器返回解析成功，斜体表示服务器返回解析失败或NXDOMAIN。
+
+
+## DNS出口（DNS泄露）测试
+<img width="640" height="515" alt="image" src="https://github.com/user-attachments/assets/87e29a95-d167-4c62-a65c-e0a920144120" />
+
+我们于11.2610.4.0版本新增DNS出口（DNS泄露）测试，调用国内外知名DNS测试站进行测试，具体来源已经在软件内标出。
+
+可在“设置关于”窗口设置IP地理位置查询源
 
