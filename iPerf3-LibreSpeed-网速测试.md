@@ -1,4 +1,4 @@
-# iPerf3测速工具 & LibreSpeed开服器
+# iPerf3测速工具  LibreSpeed开服器
 
 ## iPerf3测速工具
 
@@ -53,5 +53,25 @@ iPerf工作在传输层，数据包极其精简，极限性能更强； LibreSpe
 查询器X的iperf使用的是[iperf3-win-builds](https://github.com/ar51an/iperf3-win-builds/releases)，LibreSpeed开服后端使用[EmbedIO](https://www.nuget.org/packages/EmbedIO)。
 
 **开服稳定性、并发数等详细信息，请参考对应项目的介绍。查询器X不对稳定性等做任何保证。只建议在有需要情况使用这两个功能，长期稳定开服请选择更专业的软件。**
+
+
+## 网速测试(上传/下载)
+
+<img width="489" height="399" alt="image" src="https://github.com/user-attachments/assets/75efbded-57ab-45f2-966d-e6cf9904a9fa" />
+
+本功能用于测试指定网卡的下载/上传速度。
+
+不同于其他测速工具，**本工具不内置测速节点，需要你自行挑选喜欢的测速链接。具体要求请查看仓库中的Wiki `其他自定义配置编写指南.md`**
+
+测速链接要求：
+
+下载测试：必须放文件直链，也就是浏览器或者 IDM/NDM 打开能直接下载的链接
+
+上传测试：必须放允许 POST 随机数据的链接。
+
+上传测试原理：程序会从链接中无重复随机抽取指定数量的地址，生成指定大小的随机二进制数据，直接 POST 上传。每个节点独立执行设定循环次数；HTTP 状态码本身不算传输异常。
+
+
+
 
 
